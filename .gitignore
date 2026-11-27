@@ -1,0 +1,10 @@
+build/
+output/
+node_modules/
+__pycache__/
+.env*
+*.jks
+*.p12
+*.keystore
+*.dpapi
+local.properties
