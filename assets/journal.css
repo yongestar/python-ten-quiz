@@ -1,0 +1,14 @@
+*{box-sizing:border-box}
+body{--blue:#244b8c;--ink:#182435;--paper:#faf9f5;margin:0;color:var(--ink);background:var(--paper);font:17px/1.45 'Journal Latin','Journal Chinese',sans-serif}
+button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation;background:none;border:0;padding:0}
+button:focus-visible,a:focus-visible,summary:focus-visible,label:has(input:focus-visible){outline:3px solid #3974df;outline-offset:2px}
+h1,h2,h3,p,figure{margin:0}
+.sheet{max-width:640px;margin:auto;background:var(--paper);min-height:100vh}
+header,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:8px}
+header{border-bottom:1px solid #b8bdc3;padding:0 0 8px}
+.brand,.eyebrow{color:var(--blue);letter-spacing:.08em}
+.brand{font-size:17px;font-weight:700}
+small{display:block;color:#38404d;font-size:14px}
+
+/* Unified app typography: bundled Journal Latin for English/numbers, Journal Chinese for CJK; code keeps its monospaced face. */
+html,body,button,input,select,textarea,option,label,legend,summary,header,nav,section,article,aside,main,footer,div,p,a,h1,h2,h3,h4,h5,h6,small,strong,em,b,i,li,td,th,caption{font-family:'Journal Latin','Journal Chinese',sans-serif!important}pre,code,kbd,samp{font-family:'Journal Code','Journal Chinese',monospace!important}

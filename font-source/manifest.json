@@ -1,0 +1,24 @@
+[
+  {
+    "name": "Caveat",
+    "family": "Caveat",
+    "file": "caveat",
+    "weight": "400 700",
+    "sha256": "0bdb6b660482d31531b3945849fba5916b3ef8695da7024a9e6b9ee3c4157988"
+  },
+  {
+    "name": "Roboto Mono",
+    "family": "Roboto Mono",
+    "file": "robotomono",
+    "weight": "100 700",
+    "sha256": "66a80e79d17e4c7cabd162e2916578a4cc08fd19eef6e2a643305eae9c567b2b"
+  },
+  {
+    "source": "https://api.github.com/repos/google/fonts/git/blobs/363bb08696fe4d3827bd36d3d2fbc028d1205161",
+    "family": "Long Cang",
+    "weight": "400",
+    "name": "龙藏体",
+    "sha256": "e5bf2c3f24ef2327c6f136d8f73e2f9dfdf44896fdbeb35a9515f44777bb91bc",
+    "file": "longcang"
+  }
+]
